@@ -1,0 +1,6 @@
+interface:
+  display_name: "闲鱼违禁词检测"
+  short_description: "闲鱼上架前文案违禁词自检：闲鱼 13 类 + 通用 18 类词库，P0/P1/P2 分级与替换话术，本地离线零依赖。"
+  default_prompt: "用 $xianyu-banned-words 检测这段闲鱼文案：<粘贴标题+描述>，列出 P0/P1 命中位置，并给出可直接替换的合规写法。"
+policy:
+  allow_implicit_invocation: true
